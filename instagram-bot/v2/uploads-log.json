@@ -2,6 +2,25 @@
  {
   "kind": "short",
   "v2": true,
+  "date": "2026-11-29T01:57:09.878Z",
+  "url": "https://youtube.com/shorts/bhp2W1hd-lE",
+  "title": "Bollinger Bands Explained: A Real Solana Example",
+  "text": "Two bands can show you when price stretched too far. Traders call it the Bollinger Bands. Bollinger Bands put two lines around a 20 candle average. The bands get wide when price moves fast. A close outside a band means price stretched too far. A stretched fall often snaps back toward the middle. Here is a real Solana chart from November 14. The price closed below the lower band. That candle closed at 70.23 dollars. 5 days later, Solana was 4.1 percent higher. This time the signal worked. Wait for price to confirm before you act. Always set a stop loss before you enter. The Bollinger Bands is a clue, never a promise. Watch live whale moves for free on MarketRadar Whale.",
+  "topic": "bollinger",
+  "thumbHashA": null,
+  "frameHash": "52333b971b460600",
+  "contentHashes": [
+   "521b6f330fcb0e00",
+   "4307031f13c60600",
+   "420b033f0f4a0000"
+  ],
+  "thumb": "none",
+  "privacy": "public",
+  "test": false
+ },
+ {
+  "kind": "short",
+  "v2": true,
   "date": "2026-11-26T04:52:45.350Z",
   "url": "https://youtube.com/shorts/SG7Zp0zav8U",
   "title": "Bullish Engulfing Candle Pattern Explained: A Real Bitcoin Example",
