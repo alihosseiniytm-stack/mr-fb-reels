@@ -40,14 +40,15 @@ jobs:
         working-directory: instagram-bot
         run: node --test v2/test/*.test.mjs
       - name: Render today's v6 Short
+        id: render
         working-directory: instagram-bot
-        run: |
-          T=$(node v2/v6-pick.mjs --slot=main | sed -n 's/^topic=//p')
-          node v2/v6-make.mjs --kind=short --topic=$T --out=out
+        run: node v2/v6-auto.mjs --slot=main --kinds=short --out=out
       - name: v6 shot-list gate + standards gate (FAIL = not posted)
+        if: ${{ steps.render.outputs.topic != 'none' }}
         working-directory: instagram-bot
         run: for m in out/*.meta.json; do node v2/shotlist-gate.mjs $m; n=$(basename $m .meta.json); node v2/standards-check.mjs out $n; done
       - name: Post to Instagram via Buffer (dry run = print the request only)
+        if: ${{ steps.render.outputs.topic != 'none' }}
         working-directory: instagram-bot
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
