@@ -67,17 +67,20 @@ jobs:
         run: node --test v2/test/*.test.mjs
 
       - name: Render today's v6 Short (owner D195 - every video on every platform = v6)
+        id: render
         working-directory: instagram-bot
         run: |
-          T="${{ inputs.topic }}"; if [ -z "$T" ]; then T=$(node v2/v6-pick.mjs --slot=main | sed -n "s/^topic=//p"); node v2/v6-pick.mjs --slot=main | head -1; else echo "one-off topic=$T"; fi
-          ARTICLE_URL="${{ inputs.article_url }}" node v2/v6-make.mjs --kind=short --topic=$T --out=out
+          T="${{ inputs.topic }}"; [ -n "$T" ] && echo "one-off topic=$T"
+          ARTICLE_URL="${{ inputs.article_url }}" node v2/v6-auto.mjs --slot=main --kinds=short --topic="$T" --out=out
 
       - name: v6 shot-list gate + standards gate (FAIL = not posted)
+        if: ${{ steps.render.outputs.topic != 'none' }}
         working-directory: instagram-bot
         run: |
           for m in out/*.meta.json; do node v2/shotlist-gate.mjs $m; n=$(basename $m .meta.json); node v2/standards-check.mjs out $n; done
 
       - name: Post the v6 Short (TikTok via Zernio)
+        if: ${{ steps.render.outputs.topic != 'none' }}
         working-directory: instagram-bot
         env:
           PLATFORM: tt
