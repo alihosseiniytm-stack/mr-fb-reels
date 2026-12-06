@@ -2,6 +2,25 @@
  {
   "kind": "short",
   "v2": true,
+  "date": "2026-12-06T02:10:09.010Z",
+  "url": "https://youtube.com/shorts/hnoO2iozudY",
+  "title": "Trading Volume Explained: A Real Bitcoin Example",
+  "text": "Price tells you what happened. Volume tells you how strong it was. Traders call it the volume. Volume shows how much was traded in each candle. Tall bars mean many traders took part. A bar over 2.5 times the average is a spike. A spike on a green candle means strong buying. Here is a real Bitcoin chart from August 21. Volume jumped to 4.1 times its average. That candle closed at 78,383 dollars. 5 days later, Bitcoin was 0.8 percent higher. This time the signal worked. Wait for price to confirm before you act. Always set a stop loss before you enter. The volume is a clue, never a promise. Watch live whale moves for free on MarketRadar Whale.",
+  "topic": "volume",
+  "thumbHashA": null,
+  "frameHash": "12333b17134e0e00",
+  "contentHashes": [
+   "3247331307c60400",
+   "572327071bc60600",
+   "2207070f274e0c00"
+  ],
+  "thumb": "none",
+  "privacy": "public",
+  "test": false
+ },
+ {
+  "kind": "short",
+  "v2": true,
   "date": "2026-12-05T04:57:26.703Z",
   "url": "https://youtube.com/shorts/ihoGTA6ElEU",
   "title": "Tweezer Bottom Candle Pattern Explained: A Real Bitcoin Example",
