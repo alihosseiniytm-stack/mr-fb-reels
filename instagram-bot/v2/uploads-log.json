@@ -2,6 +2,25 @@
  {
   "kind": "short",
   "v2": true,
+  "date": "2026-12-16T09:34:16.323Z",
+  "url": "https://youtube.com/shorts/Dfxa5Hq3hZM",
+  "title": "Whale Trade Replay: $17.8M ETH Short, Step by Step",
+  "text": "Let us replay a real whale trade, step by step. The player: a wallet starting with 0x7fda. The game: a 17.8 million dollar short on ETH. First, entry: 1,470 dollars. Step two: 25 times leverage. So a 1 percent move becomes 25 percent on its money. Danger line: 2,759 dollars. Now: 1,362 dollars. That is plus 185 percent on the whale's own money. Without leverage, it would be only 7.4 percent. Lesson one: big money can still be liquidated. Lesson two: the entry price decides everything. Lesson three: small leverage keeps you in the game. Copying whales blindly is not a plan. Watch live whale moves for free on MarketRadar Whale.",
+  "topic": "replay",
+  "thumbHashA": null,
+  "frameHash": "4633331b0f470e00",
+  "contentHashes": [
+   "1604142600400400",
+   "2653130b074f0600",
+   "360c185600400e00"
+  ],
+  "thumb": "none",
+  "privacy": "public",
+  "test": false
+ },
+ {
+  "kind": "short",
+  "v2": true,
   "date": "2026-12-15T15:21:39.222Z",
   "url": "https://youtube.com/shorts/vLRGgLccVBM",
   "title": "What Is Chainlink (LINK)? Facts, Real Price and Whale Positions",
