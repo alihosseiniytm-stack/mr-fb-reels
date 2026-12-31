@@ -2,6 +2,25 @@
  {
   "kind": "short",
   "v2": true,
+  "date": "2026-12-31T01:38:05.368Z",
+  "url": "https://youtube.com/shorts/9HERiox1H4M",
+  "title": "Two Factor Authentication for Crypto: Crypto Safety in One Minute",
+  "text": "A password alone is not enough anymore. This is the two factor login trap. Two factor login asks for a second code. The code changes every 30 seconds. A thief with your password still cannot log in. A big 2023 study measured two factor login. It blocked 99.22 percent of takeovers. With a leaked password: 98.56 percent. Here is how to stay safe. Use an authenticator app instead of text messages. Save the backup codes on paper. Never tell anyone your code, even support. A code you share is a door you open. Share this with a friend who is new to crypto. Watch live whale moves for free on MarketRadar Whale.",
+  "topic": "two_factor_auth",
+  "thumbHashA": null,
+  "frameHash": "26173393074e0600",
+  "contentHashes": [
+   "4637339b834b0e00",
+   "43373b1b07420c00",
+   "0a18184a00400000"
+  ],
+  "thumb": "none",
+  "privacy": "public",
+  "test": false
+ },
+ {
+  "kind": "short",
+  "v2": true,
   "date": "2026-12-28T03:33:07.830Z",
   "url": "https://youtube.com/shorts/66Eka_VAqRU",
   "title": "Three White Soldiers Candle Pattern Explained: A Real Ethereum Example",
